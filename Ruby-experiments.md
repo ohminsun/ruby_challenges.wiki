@@ -1,0 +1,4 @@
+Welcome to my wiki for the ruby_challenges repository.
+This repository is full of scripts and apps that I created while taking a Ruby on Rails blueprint with @Skillcrush.  It has been a learning experience getting all of these scripts together!  I am using Codio IDE on a Chromebook to create my scripts and apps, as well as push everything to GitHub.  I also am using Sinatra, ActiveRecord, postgreSQL, and Rails. 
+
+I started out as a front end developer but am now learning the back end, and I find it very powerful.  You can check out my work at: http://itsohminsun.me, tweet me at: @itsohminsun, or check out my newsletter here: http://tinyletter.com/ohminsun.  
